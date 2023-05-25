@@ -5,7 +5,7 @@ For ease of comprehension, here is an analogy: Each glyph and its inputs and out
 
 The basic structure of a spell begins with a core glyph. That core glyph can then be given a set of glyphs to do things, but cannot have more than 6. In order to do more things, additional circles must be added, each with their own set of up to 6 glyphs. Circles can also be made to run multiple times by giving them a numerical input, further increasing the amount of things that a spell can do in a single run.
 
-There are two types of circle: Orthodox and Clockwork. Orthodox circles run all of their glyphs every time they are run, whereas clockwork circles execute only one glyph per run, allowing for a less-costly step-by-step approach.
+There are two types of circle: Orthodox and Clockwork. Orthodox circles run all of their glyphs in order every time they are run, whereas clockwork circles execute only one glyph per run, allowing for a less-costly step-by-step approach.
 
 With the exception of functions, which usually cannot have outputs, all glyphs have a result which must either be stored in a sigil or fed directly into another glyph to be used. Otherwise the result is immediately forgotten.
 
