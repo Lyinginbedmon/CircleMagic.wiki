@@ -5,6 +5,19 @@ There are two main classes of sigil: Greater truths and Lesser truths.
 # Greater Truths
 These are intrinsic properties of the world and cannot be altered, but can be referenced and manipulated for other purposes.
 
+## True and False Sigils
+These sigils contain the values of true and false, 1 and 0. These are the most common results of comparison glyphs.
+## Sigils of Twos, Fours, Eights, and Sixteens
+These sigils contain the values of 2, 4, 8, and 16. Using arithmetic glyphs, in combination with the true sigil, these values can create any number necessary.
+## Sigil of the True Circle
+This sigil contains the value of 3.14159265359. You're not sure why this number is important, but it's probably something to do with circles.
+## Sigils of Descent and Ascension
+These sigils contain the vectors of up and down.
+## Sigils of the North, South, Sunset, and Sunrise
+These sigils contain the vectors for North, South, West, and East respectively.
+## Sigil of the Six Paths
+This sigil contains a tower with the values of down, up, North, South, West, and East.
+
 # Lesser Truths
 These are circumstantial values that can be altered within the spell, they are the major components of all calculations. Whilst many can be manipulated by the player's design, there are a handful that are managed exclusively by the spell itself.
 
