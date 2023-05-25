@@ -2,7 +2,15 @@
 * [Magic](https://github.com/Lyinginbedmon/CircleMagic/wiki/Magic)
 * * [Core Glyphs](https://github.com/Lyinginbedmon/CircleMagic/wiki/Core-Glyphs)
 * * [Sigils](https://github.com/Lyinginbedmon/CircleMagic/wiki/Sigils)
+* * * [Greater Truths](https://github.com/Lyinginbedmon/CircleMagic/wiki/Sigils#greater-truths)
+* * * [Lesser truths](https://github.com/Lyinginbedmon/CircleMagic/wiki/Sigils#lesser-truths)
 * * [Glyphs](https://github.com/Lyinginbedmon/CircleMagic/wiki/Glyphs)
+* * * [Arithmetic](https://github.com/Lyinginbedmon/CircleMagic/wiki/Glyphs#arithmetic-glyphs)
+* * * [Comparison](https://github.com/Lyinginbedmon/CircleMagic/wiki/Glyphs#comparison-glyphs)
+* * * [Vector](https://github.com/Lyinginbedmon/CircleMagic/wiki/Glyphs#vector-glyphs)
+* * * [World](https://github.com/Lyinginbedmon/CircleMagic/wiki/Glyphs#world-glyphs)
+* * * [Entity](https://github.com/Lyinginbedmon/CircleMagic/wiki/Glyphs#entity-glyphs)
+* * * [Tower](https://github.com/Lyinginbedmon/CircleMagic/wiki/Glyphs#tower-glyphs)
 * * [Functions](https://github.com/Lyinginbedmon/CircleMagic/wiki/Functions)
 * Blocks
 * Items
