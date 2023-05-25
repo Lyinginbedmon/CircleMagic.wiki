@@ -21,25 +21,29 @@ These glyphs deal with boolean logic by comparing their inputs to one another
 * Exclusivity - Returns true if only one input is true
 
 # Vector Glyphs
-* Path Creation
-* Projection
-* Directed Area
-* Unit
-* Distance
+Vector glyphs create and examine vector values
+* Path Creation - Combines 3 given numbers into a new vector
+* Projection - Returns the dot product of two vectors
+* Directed Area - Returns the cross product of two vectors
+* Unit - Returns a given vector reduced to its smallest length, usually with values between 1 and -1
+* Distance - Returns the distance of the vector from 0,0,0
 
 # World Glyphs
-* Get Entities
-* Ray Trace
-* Block Emptiness
+World glyphs perform operations in the world to aid more complex calculations.
+* Get Entities - Returns a tower containing all player, mob, or item entities within a given range around a given vector position. This is primarily useful for creating area-of-effect spells.
+* Ray Trace - Fires a line between two given vectors, returning either the first solid block or entity hit by the line. An example of using this is determining where a falling entity will land or to find what an entity is looking at beyond the limited range of the glyph of the other.
+* Block Emptiness - Returns a value between 0 and 2 representing if a given vector position in the world is filled with a solid block. 0 = irreplaceable block, 1 = completely empty, 2 = not empty but replaceable.
 
 # Entity Glyphs
-* Whereabouts
-* Raven's Path
-* Path
-* Vitality
-* Other
+Entity glyphs retrieve values from an entity that are not otherwise accessible from the entity value itself.
+* Whereabouts - Returns the entity's current vector position
+* Raven's Path - Returns a vector representing the direction the entity is looking
+* Path - Returns a vector representing the current direction the entity is moving
+* Vitality - Returns the entity's current health
+* Other - Returns the entity's current look target, either a vector position or another entity, up to 64 blocks away
 
 # Tower Glyphs
-* Tower Opening
-* Tower Building
-* Tower Levelling
+Tower glyphs examine and manage towers, surprisingly.
+* Tower Opening - Retrieves a value from a tower. Does not modify the tower.
+* Tower Building - Adds a value to a tower, provided it is of the same type as other values in the tower already, returns the modified tower.
+* Tower Levelling - Removes a value from a tower, returns the modified tower.
