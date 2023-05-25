@@ -1,4 +1,4 @@
-The editor screen is accessed via the sandbox and crucible of inscription blocks and is used to inscribe spells. Whilst the sandbox is intended to be Creative-only, the crucible of inscription will be available in Survival as part of a larger multi-block structure to improve its capabilities.
+The editor screen is accessed via the sandbox and crucible of inscription blocks (and eventually the pendulum item) and is used to inscribe spells. Whilst the sandbox is intended to be Creative-only, the crucible of inscription will be available in Survival as part of a larger multi-block structure to improve its capabilities.
 
 # Getting Started
 Initially, the editor screen is blank. On the left-hand side is the glyph list, displaying the available [core glyphs](https://github.com/Lyinginbedmon/CircleMagic/wiki/Core-Glyphs). Once a core glyph is selected, the glyph list is then able to be adjusted to whatever category of spell component you need. Certain limitations prevent categories from being viewed, such as temporality glyphs if one already exists.
