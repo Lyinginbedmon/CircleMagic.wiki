@@ -12,5 +12,5 @@
 * * * [Entity](https://github.com/Lyinginbedmon/CircleMagic/wiki/Glyphs#entity-glyphs)
 * * * [Tower](https://github.com/Lyinginbedmon/CircleMagic/wiki/Glyphs#tower-glyphs)
 * * [Functions](https://github.com/Lyinginbedmon/CircleMagic/wiki/Functions)
-* Blocks
+* [Blocks](https://github.com/Lyinginbedmon/CircleMagic/wiki/Blocks)
 * [Items](https://github.com/Lyinginbedmon/CircleMagic/wiki/Items)
