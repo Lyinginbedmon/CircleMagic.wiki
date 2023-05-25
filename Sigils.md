@@ -1,0 +1,49 @@
+Sigils are references to values of which the spell is aware. Every spell has its own repository of sigils and must operate on them, but the values are preserved inbetween runs as long as they are stored in a sigil.
+
+There are two main classes of sigil: Greater truths and Lesser truths.
+
+# Greater Truths
+These are intrinsic properties of the world and cannot be altered, but can be referenced and manipulated for other purposes.
+
+# Lesser Truths
+These are circumstantial values that can be altered within the spell, they are the major components of all calculations. Whilst many can be manipulated by the player's design, there are a handful that are managed exclusively by the spell itself.
+
+## Sigil of the Hourglass
+Contains a number representing how many times the spell has run. Cannot be altered.
+
+## Sigil of the Creator
+Contains the entity that originally cast the spell. Cannot be altered.
+
+## Sigil of Whereabouts
+Contains a vector representing where the spell is operating from, depending on the core glyph used. Cannot be altered.
+
+## Sigil of the Other
+Contains a target position or entity, depending on what the caster was looking at when the spell was used. Cannot be altered.
+
+## Sigil of a Raven's Path
+Contains the caster's look vector. Cannot be altered.
+
+## Sigil of the Clock Hand
+Contains the number of times a given circle has run in the current run of the spell, useful for finding a sequential entry when acting on every element in a tower. Cannot be altered.
+
+## Sigil of Continuity
+Contains a value representing whether or not the spell should continue after the current run. Can be altered, and almost any value (except for the False Glyph and equivalent values) is treated as affirmation that the spell should continue.
+
+## Sigils of Ancient Gods
+These are 16 distinct sigils that can both provide and receive values from operations in the spell. They are primarily used for storing and retrieving the results of different glyphs. The total selection is as follows:
+* Amun
+* Anubis
+* Apep
+* Bast
+* Bes
+* Hathor
+* Horus
+* Isis
+* Nepthys
+* Osiris
+* Ptah
+* Ra
+* Sobek
+* Sutekh
+* Tawaret
+* Thoth
