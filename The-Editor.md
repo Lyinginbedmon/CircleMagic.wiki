@@ -5,7 +5,7 @@ Initially, the editor screen is blank. On the left-hand side is the glyph list, 
 
 You can drag the screen to reposition your current arrangement for better visibility, as well as double-click to centre the position that was clicked on.
 
-If a specific component is clicked, a selection highlight will appear. You may then use CTRL+C and CTRL+P to copy the selected component and all of its inputs and outputs to your cursor. Right-clicking away from the glyph list clears whatever component is under your cursor.
+If a specific component is clicked, a selection highlight will appear. You may then use CTRL+C and CTRL+P to copy the selected component and all of its inputs and outputs to your cursor, and lastly you can press DELETE or BACKSPACE to delete the selected component. Right-clicking away from the glyph list clears whatever component is under your cursor.
 
 Lastly, hovering your mouse over any component in the arrangement will display its name, category, and description in a tooltip.
 
