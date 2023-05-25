@@ -2,6 +2,10 @@ The magic system provided by Circle Magic is ancient and supernatural, comprised
 
 For ease of comprehension, here is an analogy: Each glyph and its inputs and outputs is a singular sentence on a page, such as "2 + 4 = 6". Each circle therefore is a paragraph, and the core glyph is where the writing starts.
 
+The basic structure of a spell begins with a core glyph. That core glyph can then be given a set of glyphs to do things, but cannot have more than 6. In order to do more things, additional circles must be added, each with their own set of up to 6 glyphs. Circles can also be made to run multiple times by giving them a numerical input, further increasing the amount of things that a spell can do in a single run.
+
+There are two types of circle: Orthodox and Clockwork. Orthodox circles run all of their glyphs every time they are run, whereas clockwork circles execute only one glyph per run, allowing for a less-costly step-by-step approach.
+
 # Limitations
 There is a hard limit of 128 operations per spell per run. Any spell that tries to execute an operation after having reached this limit immediately stops its current run.
 
