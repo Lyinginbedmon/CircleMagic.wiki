@@ -6,7 +6,7 @@ There are two main classes of sigil: [Greater truths](https://github.com/Lyingin
 These are intrinsic properties of the world and cannot be altered, but can be referenced and manipulated for other purposes.
 
 ## True and False Sigils
-These sigils contain the values of true and false, 1 and 0. These are the most common results of comparison glyphs.
+These sigils contain the values of true and false, 1 and 0. These are the most common results of [comparison glyphs](https://github.com/Lyinginbedmon/CircleMagic/wiki/Glyphs#comparison-glyphs).
 ## Sigils of Twos, Fours, Eights, and Sixteens
 These sigils contain the values of 2, 4, 8, and 16. Using arithmetic glyphs, in combination with the true sigil, these values can create any number necessary.
 ## Sigil of the True Circle
