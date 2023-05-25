@@ -1,5 +1,7 @@
 Glyphs are the major component of all calculations in a spell, taking inputs and storing the result in any given outputs. They can also be used as inputs to other components themselves, but only to a depth of 1 (ie. no massive chains of nested glyphs). Colloquially, "glyphs" is also used to describe most other possible output components for circles and core glyphs, such as [functions](https://github.com/Lyinginbedmon/CircleMagic/wiki/Functions).
 
+As a standard, glyphs **NEVER** alter their input values, they always return a new value that must be stored in a sigil to be used later.
+
 # Arithmetic Glyphs
 These glyphs deal primarily with mathematical operations.
 * **Axiom** - Passes an input value to its outputs, usually so it can be modified without affecting the original, especially when dealing with greater truths and other values that cannot ordinarily be altered.
