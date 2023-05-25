@@ -4,7 +4,7 @@ Booleans represent true or false and can be treated as the number 1 or 0. If use
 # Numbers
 Numbers are any conventional value that is used in mathematics, both as rounded integers (1, 2, 3, etc.) and with decimal points (0.4, 0.75, 0.666, 3.14159265359, etc). In boolean logic, any number greater than 0 is treated as true.
 # Vectors
-Vectors are groups of 3 numbers representing either a direction or a position in the world. Treated as a boolean, they return true if their length (the distance to them from 0,0,0) is greater than 0. They can also be treated as a tower of 3 numbers, allowing the individual numbers to be easily retrieved.
+Vectors are groups of 3 numbers representing either a direction or a position in the world. Treated as a boolean, they return true if their length (the distance to them from 0,0,0) is greater than 0. They can also be treated as a tower of 3 numbers, allowing the individual numbers to be easily retrieved. They are often referred to as "paths" in the translations.
 # Entities
 Entities are most creatures encountered in the world, including players, mobs, and items. Treated as a vector, they return the entity's position in the world. Treated as a boolean, they return whether the entity is currently alive. More specific properties of entities can be retrieved using certain glyphs.
 # Towers
