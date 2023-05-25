@@ -11,7 +11,7 @@ With the exception of functions, which usually cannot have outputs, all glyphs h
 # Limitations
 There is a hard limit of 128 operations per spell per run. Any spell that tries to execute an operation after having reached this limit immediately stops its current run. This is a precaution to protect server performance, though it is by no means iron-clad.
 
-Additionally, every component has an associated mana cost which will (ultimately, mana is currently not implemented beyond the cost value) be extracted from the caster and may cause the caster and spell to die if the caster cannot provide enough mana for all their active consumers. Since spells can use temporality glyphs to alter how frequently they run, players are encouraged to make efficient spells.
+Additionally, every component has an associated mana cost which will (ultimately, mana is currently not implemented beyond the cost value) be extracted from the caster and may cause the caster to die if they cannot provide enough mana for all their active consumers. Any spell that is unable to recoup its mana cost, usually because the caster is dead, also stops running. Since spells can use temporality glyphs to alter how frequently they run, players are encouraged to make efficient spells that either do things gradually over time and/or with the fewest glyphs possible.
 
 # Copy/Paste
 In the editor screen of the crucible and sandbox there are two buttons located next to the Inscribe button in the lower left corner. These allow you to copy the NBT data of the displayed arrangement to, and paste an arrangement currently stored in, your computer's clipboard. This makes it very easy to share spells with your peers!
