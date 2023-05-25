@@ -13,4 +13,4 @@
 * * * [Tower](https://github.com/Lyinginbedmon/CircleMagic/wiki/Glyphs#tower-glyphs)
 * * [Functions](https://github.com/Lyinginbedmon/CircleMagic/wiki/Functions)
 * Blocks
-* Items
+* [Items](https://github.com/Lyinginbedmon/CircleMagic/wiki/Items)
