@@ -1,7 +1,7 @@
 The magic system provided by Circle Magic is ancient and supernatural, comprised of bizarre shapes known as "circles" interlocking to produce various effects. These spells are created using [the editor screen](https://github.com/Lyinginbedmon/CircleMagic/wiki/The-Editor).
 
 # Basics
-For ease of comprehension, here is an analogy: Each glyph and its inputs and outputs is a singular sentence on a page, such as "2 + 4 = 6". Each circle therefore is a paragraph, and the core glyph is where the writing starts.
+For ease of comprehension, here is an analogy: Each glyph and its inputs and outputs is a singular sentence on a page, such as "2 + 4 = 6". Each circle therefore is a paragraph, and the core glyph is where the writing starts. A nested circle could be thought of as a page reference in this respect.
 
 The basic structure of a spell begins with a core glyph. That core glyph can then be given a set of glyphs to do things, but cannot have more than 6. In order to do more things, additional circles must be added, each with their own set of up to 6 glyphs. Circles can also be made to run multiple times by giving them a numerical input, further increasing the amount of things that a spell can do in a single run.
 
