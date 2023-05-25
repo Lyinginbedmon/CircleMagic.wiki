@@ -1,6 +1,6 @@
 Sigils are references to [values](https://github.com/Lyinginbedmon/CircleMagic/wiki/Values) of which the spell is aware. Every spell has its own repository of sigils and must operate on them, but values stored in sigils are preserved inbetween runs of that spell.
 
-There are two main classes of sigil: Greater truths and Lesser truths.
+There are two main classes of sigil: [Greater truths](https://github.com/Lyinginbedmon/CircleMagic/wiki/Sigils#greater-truths) and [Lesser truths](https://github.com/Lyinginbedmon/CircleMagic/wiki/Sigils#lesser-truths).
 
 # Greater Truths
 These are intrinsic properties of the world and cannot be altered, but can be referenced and manipulated for other purposes.
