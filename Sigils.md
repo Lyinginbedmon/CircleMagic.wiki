@@ -1,4 +1,4 @@
-Sigils are references to values of which the spell is aware. Every spell has its own repository of sigils and must operate on them, but the values are preserved inbetween runs as long as they are stored in a sigil.
+Sigils are references to [values](https://github.com/Lyinginbedmon/CircleMagic/wiki/Values) of which the spell is aware. Every spell has its own repository of sigils and must operate on them, but values stored in sigils are preserved inbetween runs of that spell.
 
 There are two main classes of sigil: Greater truths and Lesser truths.
 
