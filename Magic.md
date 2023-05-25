@@ -9,7 +9,7 @@ There are two types of circle: Orthodox and Clockwork. Orthodox circles run all 
 With the exception of functions, which usually cannot have outputs, all glyphs have a result which must either be stored in a sigil or fed directly into another glyph to be used, otherwise they are immediately discarded.
 
 # Limitations
-There is a hard limit of 128 operations per spell per run. Any spell that tries to execute an operation after having reached this limit immediately stops its current run.
+There is a hard limit of 128 operations per spell per run. Any spell that tries to execute an operation after having reached this limit immediately stops its current run. This is a precaution to protect server performance, though it is by no means iron-clad.
 
 Additionally, every component has an associated mana cost which will (ultimately, mana is currently not implemented beyond the cost value) be extracted from the caster and may cause the caster and spell to die if the caster cannot provide enough mana for all their active consumers. Since spells can use temporality glyphs to alter how frequently they run, players are encouraged to make efficient spells.
 
